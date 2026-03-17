@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy | Bhagavad Gita Hindi Shlok</title>
+    <meta
+      name="description"
+      content="Privacy Policy for Bhagavad Gita Hindi Shlok app, including third-party API disclosure."
+    />
+    <link rel="stylesheet" href="privacy-policy.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div class="brand">
+          <div class="brand__title">Bhagavad Gita Hindi Shlok</div>
+          <div class="brand__subtitle">Privacy Policy</div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <p class="muted">
+          <strong>Effective date:</strong>
+          <span id="effectiveDate">2026-03-18</span>
+        </p>
+
+        <p>
+          This Privacy Policy explains how the <strong>Bhagavad Gita Hindi Shlok</strong> mobile
+          application (the “App”) handles information when you use it.
+        </p>
+
+        <h2>Summary</h2>
+        <ul>
+          <li><strong>No account required</strong>: The App does not require you to create an account.</li>
+          <li>
+            <strong>Third-party content source</strong>: The App fetches Bhagavad Gita chapters/verses
+            from a third-party API.
+          </li>
+          <li><strong>No selling of data</strong>: We do not sell personal information.</li>
+        </ul>
+
+        <h2>Information We Collect</h2>
+        <p>
+          The App is designed to work without collecting personal information such as your name,
+          email address, or phone number.
+        </p>
+
+        <h3>Automatically collected information</h3>
+        <p>
+          Like most apps, basic technical information may be processed by your device/OS and network
+          provider when you use the App (for example, IP address, device model, and operating system
+          version). This is typically required to make network requests and deliver content.
+        </p>
+
+        <h2>Third-Party Services (Bhagavad Gita API)</h2>
+        <p>
+          The App uses a third-party API to retrieve Bhagavad Gita data (chapters and shloks):
+        </p>
+        <ul>
+          <li>
+            <strong>Service</strong>: Bhagavad Gita API (Vedic Scriptures)
+          </li>
+          <li>
+            <strong>Base URL</strong>:
+            <a href="https://vedicscriptures.github.io" target="_blank" rel="noreferrer noopener"
+              >https://vedicscriptures.github.io</a
+            >
+          </li>
+          <li>
+            <strong>Example endpoints</strong>:
+            <span class="code">/chapters</span>,
+            <span class="code">/chapter/:ch</span>,
+            <span class="code">/slok/:ch/:sl</span>
+          </li>
+        </ul>
+        <p>
+          When the App requests content from this API, your device will connect to that service and
+          the service may receive technical information such as your IP address and request details.
+          This information is processed under the third party’s terms and policies.
+        </p>
+
+        <h2>How We Use Information</h2>
+        <ul>
+          <li><strong>To provide content</strong>: Fetch and display chapters and shloks in the App.</li>
+          <li><strong>To improve reliability</strong>: Diagnose crashes or performance issues (if applicable).</li>
+        </ul>
+
+        <h2>Data Storage</h2>
+        <p>
+          The App does not maintain user profiles. If the App caches content (for example, saving
+          previously viewed shloks on your device), that data remains on your device unless you clear
+          the App data or uninstall the App.
+        </p>
+
+        <h2>Children’s Privacy</h2>
+        <p>
+          The App is intended for a general audience. We do not knowingly collect personal
+          information from children. If you believe a child has provided personal information, please
+          contact us so we can delete it.
+        </p>
+
+        <h2>Your Choices</h2>
+        <ul>
+          <li><strong>Uninstall</strong>: You can stop all data processing by uninstalling the App.</li>
+          <li><strong>Network access</strong>: You can disable network access in your device settings, but content may not load.</li>
+        </ul>
+
+        <h2>Changes to This Privacy Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time. We will post the updated version on
+          this page with a new effective date.
+        </p>
+
+        <h2>Contact</h2>
+        <p class="muted">
+          If you have questions about this Privacy Policy, contact:
+          <br />
+          <span class="code">[buildwithjitendra@gmail.com]</span>
+        </p>
+      </section>
+
+      <footer class="site-footer">
+        <div class="site-footer__inner">
+          <span class="muted">© <span id="year"></span> Bhagavad Gita Hindi Shlok</span>
+        </div>
+      </footer>
+    </main>
+
+    <script>
+      (function () {
+        var y = new Date().getFullYear();
+        var yearEl = document.getElementById("year");
+        if (yearEl) yearEl.textContent = String(y);
+      })();
+    </script>
+  </body>
+</html>
+
